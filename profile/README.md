@@ -7,7 +7,7 @@
   ○  
   
 ```
-Betterleaks is better secrets scanner.
+Betterleaks is a better secrets scanner.
 
 It's highly configurable.
 
