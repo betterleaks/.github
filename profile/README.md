@@ -1,13 +1,11 @@
 # Betterleaks
 ```
-
-  ○
-  ○
-  ●
-  ○  
-  
+ + ○
+   ▾  
 ```
 Betterleaks is a better secrets scanner.
+
+It’s built to be called by AI agents.
 
 It's highly configurable.
 
