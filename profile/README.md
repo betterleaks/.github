@@ -2,10 +2,7 @@
 
 ![Betterleaks logo](https://raw.githubusercontent.com/betterleaks/.github/main/betterleaks-cube-medium.gif)
 
-```text
 Betterleaks is a better secrets scanner.
-                        ▴▴▴▴▴▴▴
-```
 
 Secrets leak everywhere: git repositories, CI artifacts, issue trackers, datasets, logs, and places we haven’t thought to scan yet.
 
